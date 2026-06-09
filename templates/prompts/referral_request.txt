@@ -1,0 +1,10 @@
+Hi {referrer_name},
+
+I hope you're well. I'm interested in the {job_title} position at {company} and was wondering if you'd be willing to refer me.
+
+Short context: {context}
+
+I appreciate any help or pointers — happy to share a tailored resume and a short summary of fit.
+
+Thanks,
+{your_name}

@@ -23,3 +23,6 @@ jobs:
         run: |
           bash ./scripts/ci/build.sh
           bash ./scripts/ci/test.sh
+      - name: Run unit tests
+        run: |
+          python -m pytest -q

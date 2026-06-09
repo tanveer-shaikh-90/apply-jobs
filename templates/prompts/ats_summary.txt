@@ -1,0 +1,8 @@
+Job Title: {job_title}
+Company: {company}
+
+Summary of key ATS keywords to emphasize:
+{keywords}
+
+Suggested resume bullet points:
+{bullets}

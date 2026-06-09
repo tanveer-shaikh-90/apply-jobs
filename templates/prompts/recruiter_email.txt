@@ -1,0 +1,8 @@
+Hi {hiring_manager},
+
+I came across the {job_title} role at {company} and believe my experience in {highlights} is a good fit. Briefly, I have worked on {examples} and have strong experience with {skills}.
+
+Could we discuss how my background maps to this opening? I can share a tailored resume or schedule a call.
+
+Thanks,
+{your_name}
