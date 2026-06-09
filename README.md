@@ -20,6 +20,33 @@ pip install -r requirements.txt
 python -m apply_jobs.cli run --config config.yaml
 ```
 
+Setup (Google APIs & LLM)
+
+- Gmail API (for ingest):
+	1. Go to https://console.developers.google.com/ and create a project.
+	2. Enable the Gmail API and create OAuth client credentials (Desktop app).
+	3. Download `credentials.json` and place it at the repository root.
+	4. On first run, the code will open a browser to authenticate and create `token.json`.
+
+- Google Sheets (tracking):
+	1. Create a service account with Editor access to the sheet you want to use.
+	2. Download the service account JSON file and set the env var:
+		 ```bash
+		 export GOOGLE_SERVICE_ACCOUNT_JSON=/path/to/service-account.json
+		 ```
+	3. Share the Google Sheet with the service account email.
+
+- Ollama (local LLM):
+	1. Install Ollama following https://ollama.ai/docs
+	2. Install or pull a model (e.g., `ollama pull llama3`).
+
+- Docker & local infra:
+	- Use `docker-compose up -d` to start Postgres, MinIO, Airflow, Spark, and the app container for development.
+
+Security notes
+- Never commit `credentials.json`, service account keys, or `token.json`.
+- Use environment variables or GitHub Secrets for CI credentials.
+
 Files added
 - `src/apply_jobs/` — core modules
 - `.github/workflows/scheduler.yml` — example GitHub Actions schedule
