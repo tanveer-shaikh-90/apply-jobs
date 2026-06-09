@@ -1,0 +1,12 @@
+apply_threshold: 70
+resume_skills:
+  - SQL
+  - Azure
+  - Databricks
+  - PySpark
+  - Power BI
+  - Fabric
+sample_jd: |
+  We are hiring a Data Engineer. Requirements: Experience with SQL, Databricks, Python, AWS. Good communication skills.
+google_sheet_id: ""
+ollama_model: "llama3"

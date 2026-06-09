@@ -1,0 +1,11 @@
+apply_jobs:
+  outputs:
+    dev:
+      type: postgres
+      host: localhost
+      user: postgres
+      password: postgres
+      port: 5432
+      dbname: airflow
+      schema: public
+  target: dev

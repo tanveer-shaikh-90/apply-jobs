@@ -1,0 +1,7 @@
+name: apply_jobs_dbt
+version: '1.0'
+profile: apply_jobs
+config-version: 2
+model-paths: [models]
+target-path: target
+clean-targets: ["target"]
